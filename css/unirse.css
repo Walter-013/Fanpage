@@ -58,3 +58,30 @@ button{
 button:hover{
     background-color: rgb(126, 50, 69);
 }
+
+/* Aviso de registro no disponible */
+.aviso{
+    width: 70%;
+    box-sizing: border-box;
+    margin: 50px auto;
+    padding: 30px 20px;
+    background-color: rgb(128, 0, 32);
+    border: 4px double rgb(212, 175, 55);
+    border-radius: 15px;
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.5);
+}
+.aviso h2{
+    margin-top: 0;
+    font-size: clamp(1.1em, 4vw, 1.8em);
+    text-decoration: underline;
+}
+.aviso p{
+    line-height: 1.5;
+    margin: 15px 0;
+}
+@media (max-width: 600px){
+    .aviso{
+        width: 90%;
+        padding: 20px 15px;
+    }
+}

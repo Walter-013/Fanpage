@@ -306,3 +306,37 @@ footer>div>a:hover{
     margin: 10px;
 }
 
+/* Enlaces estaticos a fuentes externas */
+.enlace_fuente{
+    display: block;
+    margin: 10px 0;
+    padding: 12px;
+    background-color: rgb(128, 0, 32);
+    border: 1px solid rgb(212, 175, 55);
+    border-radius: 15px;
+    color: rgb(255, 255, 240);
+    text-align: center;
+}
+.enlace_fuente:hover,
+.enlace_fuente:focus{
+    color: rgb(212, 175, 55);
+}
+.medios_nota{
+    margin: 15px 0 5px;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+/* Aviso del buzon de mensajes */
+.aside_der_aviso{
+    width: 90%;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 15px 10px;
+    background-color: rgb(25, 25, 112);
+    border: 1px solid rgb(212, 175, 55);
+    border-radius: 15px;
+    color: ivory;
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
