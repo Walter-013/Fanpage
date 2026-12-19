@@ -232,14 +232,14 @@ h1{
     box-shadow: 0 0 40px rgba(212, 175, 55, 1);
 }
 
-.medios_details, .redes_details{
+.medios_details{
     border: 1px solid rgb(212, 175, 55) ;
     background-color:rgb(25, 25, 112) ;
     color: ivory;
     box-shadow: none;
     margin: 10px 0;
 }
-.medios_details:hover, .redes_details:hover{
+.medios_details:hover{
     background-color: rgb(43, 43, 112) ;
 }
 summary{
@@ -270,13 +270,86 @@ iframe{
     box-sizing: border-box;
     background-color: grey;
 }
-.redes_img{
+/* Sección Redes: rejilla de enlaces sociales */
+.redes_titulo{
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+.visually-hidden{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+.redes_grid{
+    list-style: none;
+    margin: 20px auto 0;
+    padding: 0;
+    max-width: 720px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+.redes_grid > li{
+    display: flex;
+}
+.redes_item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
     width: 100%;
     box-sizing: border-box;
-    margin: 10px 0;
+    padding: 18px 12px;
+    border: 1px solid rgb(212, 175, 55);
+    border-radius: 15px;
+    background-color: rgb(25, 25, 112); /* azul marino, igual que .medios_details */
+    color: rgb(212, 175, 55);
+    text-decoration: none;
+    transition: background-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
-.redes_img:hover{
-        box-shadow: 0 0 12px rgba(212, 175, 55);
+.redes_item:hover,
+.redes_item:focus-visible{
+    background-color: rgb(43, 43, 112);
+    box-shadow: 0 0 18px rgba(212, 175, 55, 0.85);
+    transform: translateY(-2px);
+}
+.redes_item:focus-visible{
+    outline: 2px solid rgb(212, 175, 55);
+    outline-offset: 3px;
+}
+.redes_icon{
+    width: 52px;
+    height: 52px;
+    display: block;
+}
+.redes_label{
+    color: ivory;
+    font-size: 1rem;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: center;
+}
+/* Colores de marca (discretos, sobre fondo azul marino) */
+.redes_item--web .redes_icon      { color: rgb(212, 175, 55); }
+.redes_item--instagram .redes_icon{ color: #E1306C; }
+.redes_item--youtube .redes_icon  { color: #FF0000; }
+.redes_item--tiktok .redes_icon   { color: #25F4EE; }
+.redes_item--facebook .redes_icon { color: #1877F2; }
+.redes_item--x .redes_icon        { color: #FFFFFF; }
+
+@media (max-width: 600px){
+    .redes_grid{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 /* Footer */
