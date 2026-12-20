@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Album de fotos</title>
+    <title>Álbum de fotos</title>
     <link rel="stylesheet" href="../css/album-de-fotos.css">
     <link rel="stylesheet" href="../css/albums-de-estudio_eps_video-albums-en-vivo_giras.css">
     <link rel="stylesheet" href="../css/site-chrome.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&amp;display=swap" rel="stylesheet">
     <link rel="icon" href="../Imagenes/icono1.jpg">
     <meta name="robots" content="index,follow">
     <meta name="author" content="Walter Padilla">
@@ -14,15 +15,42 @@
 
 </head>
 <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
     <header>
-        <h1>Album de fotos de Taylor:</h1>
+        <h1>Álbum de fotos de Taylor:</h1>
     </header>
-    <section>
-        <div class="volver">
-            <a class="inicio" href="taylor-society.html">&lt;&lt; Inicio</a>
+    <nav class="site-nav site-nav--mobile" aria-label="Navegación principal">
+        <details class="nav-disclosure">
+            <summary class="nav-toggle">
+                <span class="nav-toggle_label">Menú</span>
+                <span class="nav-toggle_current">Álbum de fotos</span>
+            </summary>
+            <div class="nav-bar">
+                <a class="nav-bar_link discografia" href="discos.html">Discos</a>
+                <a class="nav-bar_link giras" href="giras.html">Giras</a>
+                <a class="nav-bar_link historia" href="historia.html">Su historia</a>
+                <a class="nav-bar_link album" href="album-de-fotos.html" aria-current="page">Álbum de fotos</a>
+                <a class="nav-bar_link unirse" href="unirse.html">Únete a TS-Society</a>
+                <a class="nav-bar_link proximos-shows" href="proximos-shows.html">Próximos shows</a>
+                <a class="nav-bar_link mi-carta" href="mi-carta.html">Mi carta</a>
+            </div>
+        </details>
+    </nav>
+    <nav class="site-nav site-nav--desktop" aria-label="Navegación principal">
+        <div class="nav-bar">
+            <a class="nav-bar_link discografia" href="discos.html">Discos</a>
+            <a class="nav-bar_link giras" href="giras.html">Giras</a>
+            <a class="nav-bar_link historia" href="historia.html">Su historia</a>
+            <a class="nav-bar_link album" href="album-de-fotos.html" aria-current="page">Álbum de fotos</a>
+            <a class="nav-bar_link unirse" href="unirse.html">Únete a TS-Society</a>
+            <a class="nav-bar_link proximos-shows" href="proximos-shows.html">Próximos shows</a>
+            <a class="nav-bar_link mi-carta" href="mi-carta.html">Mi carta</a>
         </div>
-    </section>
-    <main>
+    </nav>
+    <nav class="volver" aria-label="Navegación de sección">
+        <a class="inicio" href="taylor-society.html">&lt;&lt; Inicio</a>
+    </nav>
+    <main id="main">
         <div class="galeria">
             <img src="../Imagenes/galeria/800/1.webp" srcset="../Imagenes/galeria/480/1.webp 480w, ../Imagenes/galeria/800/1.webp 800w" sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, (max-width: 1400px) 33vw, 20vw" width="800" height="533" alt="foto de Taylor" class="foto1 foto" loading="eager" fetchpriority="high" decoding="async">
             <img src="../Imagenes/galeria/800/2.webp" srcset="../Imagenes/galeria/480/2.webp 480w, ../Imagenes/galeria/800/2.webp 800w" sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, (max-width: 1400px) 33vw, 20vw" width="800" height="550" alt="foto de Taylor" class="foto2 foto" loading="eager" decoding="async">

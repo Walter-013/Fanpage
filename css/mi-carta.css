@@ -1,15 +1,8 @@
-@font-face {
-  font-family: 'MiFuenteRomantica'; /* nombre que vos le das */
-  src: url('../mi-carta/CloisterBlack.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
-
-}
-
 a{
   color:#d4af37
 }
 body{
+  margin: 0;
   background: black url(../Imagenes/background1.jpg) no-repeat fixed top/cover
 }
 .carta {
@@ -33,6 +26,7 @@ h1 {
 }
 
 blockquote {
+  margin: 0;
   font-size: 1.3em;
   line-height: 1.8;
   white-space: pre-wrap; /* respeta saltos de línea */
@@ -63,7 +57,7 @@ blockquote::after {
   bottom: -20px;
 }
 blockquote p::first-letter {
-  font-family: 'MiFuenteRomantica', cursive;
+  font-family: 'Uncial Antiqua', cursive;
   font-size: 3em;
   color: #d4af37;
   margin-right: 8px;
@@ -73,3 +67,12 @@ blockquote p::first-letter {
   background-color: #4e0114;
 }
 
+@media (max-width: 430px) {
+    .carta {
+        padding: 20px;
+        margin: 20px auto;
+    }
+    blockquote {
+        padding-left: 15px;
+    }
+}

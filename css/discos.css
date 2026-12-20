@@ -14,28 +14,13 @@ h1{
     font-size: clamp(2em,8vw,3em);
     margin: 0;
 }
-.volver{
-    padding: 10px 0;
-    text-align: left;
-    border-bottom:1px solid rgb(212, 175, 55);
-}
-.inicio{
-    color:rgb(255, 255, 240);
-    text-decoration: none;
-    margin-left: 10px;
-    transition:text-shadow 0.2s ease .15s;
-}
-.inicio:hover{
-    text-shadow: 0 0 10px white ;
-    cursor: pointer;
-}
 .menu{
     display: flex;
     flex-wrap: wrap;
 }
 .discos{
     text-align: center;
-    font-size: clamp(1.5rem, 1.25rem, 1rem);
+    font-size: clamp(1rem, 4vw, 1.5rem);
     border: 1px solid rgb(212, 175, 55);
     border-radius: 15px;
     padding: 5px;

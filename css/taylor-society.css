@@ -47,9 +47,15 @@ body {
 header {
     grid-area: header;
 }
-.logo{
+.logo-link{
     width: 15%;
     position: absolute;
+    display: block;
+}
+.logo{
+    width: 100%;
+    position: static;
+    display: block;
 }
 .banner {
     width: 100%;
@@ -59,38 +65,6 @@ header {
 /* NAV */
 nav {
     grid-area: nav;
-    padding: 10px;
-    color:rgb(255, 255, 240) ; /* marfil para contraste */
-    border-top: 1px solid rgb(212, 175, 55);
-    border-bottom: 1px solid rgb(212, 175, 55);
-    background-color: rgb(54, 69, 79); /* gris carbón */
-
-}
-.nav-bar {
-    display: flex;
-    justify-content: space-around;
-    flex-wrap: wrap;
-}
-.nav-bar_link{
-    text-decoration: none;
-    display: flex;
-    text-align: center;
-    align-items: center;
-    justify-content: center;
-    font-size: clamp(1.5rem, 1.25rem, 1rem);
-    border: 1px solid rgb(212, 175, 55);
-    border-radius: 15px;
-    padding: 5px;
-    flex: 1;
-    margin: 5px;
-    min-width: 120px;
-    background-color: rgb(25, 25, 112); /* azul noche */
-    color: rgb(255, 255, 240); /* marfil */
-    transition: background-color 0.2s ease-in .15s, box-shadow 0.2s ease .15s;
-}
-.nav-bar_link:hover{
-    background-color: rgb(62, 62, 112) ;
-    box-shadow: 0 0 25px rgba(212, 175, 55, 1);
 }
 /* Aside izquierdo */
 .aside_izq{

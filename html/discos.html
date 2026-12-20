@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Discografia</title>
+    <title>Discografía</title>
     <link rel="stylesheet" href="../css/discos.css">
     <link rel="stylesheet" href="../css/site-chrome.css">
     <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&amp;display=swap" rel="stylesheet">
@@ -14,19 +14,48 @@
 
 </head>
 <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
     <header>
-        <h1>Discografia completa de Taylor:</h1>
+        <h1>Discografía completa de Taylor:</h1>
     </header>
-    <section>
-        <div class="volver">
-            <a class="inicio" href="taylor-society.html">&lt;&lt; Inicio</a>
+    <nav class="site-nav site-nav--mobile" aria-label="Navegación principal">
+        <details class="nav-disclosure">
+            <summary class="nav-toggle">
+                <span class="nav-toggle_label">Menú</span>
+                <span class="nav-toggle_current">Discografía</span>
+            </summary>
+            <div class="nav-bar">
+                <a class="nav-bar_link discografia" href="discos.html" aria-current="page">Discos</a>
+                <a class="nav-bar_link giras" href="giras.html">Giras</a>
+                <a class="nav-bar_link historia" href="historia.html">Su historia</a>
+                <a class="nav-bar_link album" href="album-de-fotos.html">Álbum de fotos</a>
+                <a class="nav-bar_link unirse" href="unirse.html">Únete a TS-Society</a>
+                <a class="nav-bar_link proximos-shows" href="proximos-shows.html">Próximos shows</a>
+                <a class="nav-bar_link mi-carta" href="mi-carta.html">Mi carta</a>
+            </div>
+        </details>
+    </nav>
+    <nav class="site-nav site-nav--desktop" aria-label="Navegación principal">
+        <div class="nav-bar">
+            <a class="nav-bar_link discografia" href="discos.html" aria-current="page">Discos</a>
+            <a class="nav-bar_link giras" href="giras.html">Giras</a>
+            <a class="nav-bar_link historia" href="historia.html">Su historia</a>
+            <a class="nav-bar_link album" href="album-de-fotos.html">Álbum de fotos</a>
+            <a class="nav-bar_link unirse" href="unirse.html">Únete a TS-Society</a>
+            <a class="nav-bar_link proximos-shows" href="proximos-shows.html">Próximos shows</a>
+            <a class="nav-bar_link mi-carta" href="mi-carta.html">Mi carta</a>
         </div>
-    </section>
-    <div class="menu">
-        <a class="discos" href="albums-de-estudio.html">Album´s de estudio</a>
-        <a class="discos" href="eps.html">EP´s</a>
-        <a class="discos" href="video-albums-en-vivo.html">Video/album´s en vivo</a>
-    </div>
+    </nav>
+    <nav class="volver" aria-label="Navegación de sección">
+        <a class="inicio" href="taylor-society.html">&lt;&lt; Inicio</a>
+    </nav>
+    <main id="main">
+        <nav class="menu" aria-label="Secciones de discografía">
+            <a class="discos" href="albums-de-estudio.html">Álbumes de estudio</a>
+            <a class="discos" href="eps.html">EPs</a>
+            <a class="discos" href="video-albums-en-vivo.html">Video/álbumes en vivo</a>
+        </nav>
+    </main>
     <footer>
         <div class="footer-box">
             <p class="copyright">© 2026 TS-Society todos los derechos reservados.</p>
